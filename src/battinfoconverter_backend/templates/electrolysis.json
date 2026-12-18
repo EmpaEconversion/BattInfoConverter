@@ -88,7 +88,7 @@
           },
           {
             "Metadata": "Schema version",
-            "Value": "0.2.1",
+            "Value": "0.2.2",
             "Unit": null,
             "Priority": "required",
             "Note": "Version of this schema, do not change",
@@ -1315,6 +1315,22 @@
             "Ontology link": "hasComponentB-type|CatholyteCompartment-hasReferenceElectrode"
           },
           {
+            "Metadata": "Reference electrode in catholyte compartment potential",
+            "Value": 0.197,
+            "Unit": "V",
+            "Priority": "optional",
+            "Note": "Usually vs SHE",
+            "Ontology link": "hasComponentB-type|CatholyteCompartment-hasReferenceElectrode-hasMeasuredProperty-ElectrodePotential"
+          },
+          {
+            "Metadata": "Reference electrode in catholyte compartment reference",
+            "Value": "StandardHydrogenElectrode",
+            "Unit": null,
+            "Priority": "optional",
+            "Note": "Usually StandardHydrogenElectrode, leave empty if no catholyte reference",
+            "Ontology link": "hasComponentB-type|CatholyteCompartment-hasReferenceElectrode-hasMeasuredProperty-type|ElectrodePotential-hasReferenceElectrode"
+          },
+          {
             "Metadata": "Membrane projected area",
             "Value": 1,
             "Unit": "cm2",
@@ -1345,6 +1361,22 @@
             "Priority": "optional",
             "Note": null,
             "Ontology link": "hasComponentC-type|AnolyteCompartment-hasReferenceElectrode"
+          },
+          {
+            "Metadata": "Reference electrode in anolyte compartment potential",
+            "Value": null,
+            "Unit": "V",
+            "Priority": "optional",
+            "Note": "Usually vs SHE",
+            "Ontology link": "hasComponentC-type|AnolyteCompartment-hasReferenceElectrode-hasMeasuredProperty-ElectrodePotential"
+          },
+          {
+            "Metadata": "Reference electrode in anolyte compartment reference",
+            "Value": null,
+            "Unit": null,
+            "Priority": "optional",
+            "Note": "Usually StandardHydrogenElectrode, leave empty if no anolyte reference",
+            "Ontology link": "hasComponentC-type|AnolyteCompartment-hasReferenceElectrode-hasMeasuredProperty-type|ElectrodePotential-hasReferenceElectrode"
           },
           {
             "Metadata": "Positive electrode geometric surface area",
@@ -1954,6 +1986,10 @@
       },
       {
         "Class": "NormalHydrogenElectrode",
+        "Note": null
+      },
+      {
+        "Class": "StandardHydrogenElectrode",
         "Note": null
       },
       {

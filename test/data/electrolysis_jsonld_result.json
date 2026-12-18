@@ -35,7 +35,7 @@
             "Project: SFOE SWEET Refuel.ch/ETHB ORD PREMISE",
             "Assembled manually or by robot: Manually",
             "Schema name: ElectrolysisCellSchema",
-            "Schema version: 0.2.1"
+            "Schema version: 0.2.2"
         ],
         "hasNegativeElectrode": {
             "@type": [
@@ -319,7 +319,21 @@
                     "@type": [
                         "ReferenceElectrode",
                         "SilverChlorideElectrode"
-                    ]
+                    ],
+                    "hasMeasuredProperty": {
+                        "@type": "ElectrodePotential",
+                        "hasNumericalPart": {
+                            "@type": "RealData",
+                            "hasNumberValue": 0.197
+                        },
+                        "hasMeasurementUnit": "Volt",
+                        "hasReferenceElectrode": {
+                            "@type": [
+                                "ReferenceElectrode",
+                                "StandardHydrogenElectrode"
+                            ]
+                        }
+                    }
                 }
             },
             {
@@ -815,7 +829,7 @@
     },
     "rdfs:comment": [
         "BattINFO Converter backend v3.4.1",
-        "Using template: ElectrolysisCellSchema v0.2.1",
+        "Using template: ElectrolysisCellSchema v0.2.2",
         "Software credit: This JSON-LD was created using the BattINFO Converter Python package (https://github.com/EmpaEconversion/BattInfoConverter), developed at Empa, Swiss Federal Laboratories for Materials Science and Technology in the Laboratory Materials for Energy Conversion."
     ]
 }
